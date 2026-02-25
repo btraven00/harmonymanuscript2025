@@ -1,0 +1,2 @@
+slurm-batch.sh scripts/env-new-harmony.txt scripts/cmd-new.txt
+slurm-batch.sh scripts/env-old-harmony.txt scripts/cmd.txt

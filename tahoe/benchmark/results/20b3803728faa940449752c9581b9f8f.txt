@@ -1,0 +1,19 @@
+{
+  "covariate_factors": "sample",
+  "dataset": "tahoe-profile",
+  "harmony_clusters": 100,
+  "harmony_version": "old",
+  "iterations": "10",
+  "magic": "50B",
+  "ncpus": "16",
+  "number_of_pcs": 20,
+  "output_dir": "outs/",
+  "replicate": "4",
+  "sigma": 0.1,
+  "theta": {},
+  "batches_included": 50,
+  "covariates": 1,
+  "cells_included": 1000000,
+  "peak_memory": 8489.4883,
+  "elapsed_secs": 700.128
+}

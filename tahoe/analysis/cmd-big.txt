@@ -1,0 +1,6 @@
+#!/bin/sh
+module load miniforge3
+conda activate Razimuth
+cd /PHShome/np492/lustre/harmony/tahoe-100M
+./RunHarmony.R -d tahoe -r 2 -o ./results/ -f sample -n 16 
+# ./RunHarmony.R -d tahoe -r 3 -o ./results/  -p 20 -f sample -n 16
